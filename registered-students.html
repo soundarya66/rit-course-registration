@@ -6,7 +6,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Registered Students | Rajeev Institute of Technology</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .rt-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 20px;
+            background: #fff;
+            border: 1px solid #cbd8e8;
+            border-radius: 10px;
+        }
+
+        table.rt {
+            width: 100%;
+            min-width: 1000px;
+            border-collapse: collapse;
+            background: #fff;
+        }
+
+        .rt th,
+        .rt td {
+            border: 1px solid #cbd8e8;
+            padding: 13px 12px;
+            text-align: left;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .rt th {
+            background: #0a2a66;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .rt tbody tr:nth-child(even) {
+            background: #f2f7ff;
+        }
+
+        .rt tbody tr:hover {
+            background: #e3efff;
+        }
+
+        .rt td {
+            color: #1c2740;
+        }
+
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .toolbar input,
+        .toolbar select {
+            padding: 11px;
+            border: 1px solid #cbd8e8;
+            border-radius: 7px;
+        }
+
+        .count {
+            font-weight: 600;
+            margin: 12px 0;
+        }
+
+        @media(max-width: 600px) {
+            .rt-wrap {
+                overflow-x: auto;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
 <div id="site-header"></div>
