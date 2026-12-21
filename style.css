@@ -86,3 +86,94 @@
 
 </body>
 </html>
+
+/* REGISTERED STUDENTS TABLE */
+
+.rt-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.rt {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse !important;
+    border: 2px solid #0a2a66 !important;
+    background: #ffffff;
+    table-layout: auto;
+}
+
+.rt thead {
+    display: table-header-group !important;
+}
+
+.rt tbody {
+    display: table-row-group !important;
+}
+
+.rt tr {
+    display: table-row !important;
+}
+
+.rt th {
+    background: #0a2a66 !important;
+    color: #ffffff !important;
+    padding: 14px 12px !important;
+    border: 1px solid #ffffff !important;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.rt td {
+    display: table-cell !important;
+    padding: 12px !important;
+    border: 1px solid #0a2a66 !important;
+    color: #1c2740;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.rt tbody tr:nth-child(even) {
+    background: #e8f4ff !important;
+}
+
+.rt tbody tr:hover {
+    background: #d5eaff !important;
+}
+
+.rt td:before {
+    content: none !important;
+}
+
+/* MOBILE TABLE SCROLLING */
+
+@media(max-width:800px) {
+    .rt-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .rt {
+        display: table !important;
+        min-width: 1000px;
+    }
+
+    .rt thead {
+        display: table-header-group !important;
+    }
+
+    .rt tbody {
+        display: table-row-group !important;
+    }
+
+    .rt tr {
+        display: table-row !important;
+    }
+
+    .rt th,
+    .rt td {
+        display: table-cell !important;
+    }
+}
+
